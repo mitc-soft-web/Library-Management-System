@@ -1,0 +1,14 @@
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+C:\Users\HOD-SW\Desktop\Proj_Repos\Console_Apps\LMS\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
