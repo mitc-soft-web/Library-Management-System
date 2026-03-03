@@ -6,7 +6,7 @@ namespace ConsoleApp1
 {
     public class Book
     {
-        public Guid Id { get; } = Guid.NewGuid();
+        public int Id { get; set; } 
         public required string Title { get; set; }
         public required string Author { get; set; }
         public required int YearOfPublication { get; set; }

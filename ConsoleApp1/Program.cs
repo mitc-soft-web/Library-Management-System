@@ -4,7 +4,7 @@ bool run = true;
 
 BookManager _bookManager = new BookManager();
 
-Console.WriteLine("Welcome to Library MAnagement System");
+Console.WriteLine("Welcome to Library Management System");
 while(run)
 {
     Console.WriteLine("Choose option below\n1. Add a book\n2. View All Books\n3. Borrow a book\n4. Return a Book\n5. Exit");
